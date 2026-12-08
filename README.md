@@ -10,7 +10,7 @@ GridPulse Global explores electricity across India, South Korea, the United Stat
 
 The launcher finds an existing virtual environment with FastAPI and Uvicorn. If you already installed GridPulse this normally uses those packages. For a fresh environment, install fastapi and uvicorn, then run "python launcher.py". The original British dashboard, model, analyst and video remain accessible via "Original GridPulse" when the launcher finds your downloaded app.py and its dependencies load. The add-on uses its own Python package and database.
 
-## Use each workspac
+## Use each workspace
 
 - Operator opens public feeds for Gujarat and Maharashtra, the South Korean electricity market, or Great Britain. It checks the selected feed once per minute while visible. Each value shows its observation time. The Korean value is market load. The Indian state connector accepts blocks tagged "actual". Great Britain uses Elexon Initial National Demand Outturn. Monthly alerts use TWh and are individual preferences saved by this browser.
 - Analyst overlays two countries on common calendar months in TWh or rebased to 100. Inspect the chronological model evaluation, compare it with the seasonal baseline, or ask the data assistant about the selected country's peak, forecast, latest publication or error.
