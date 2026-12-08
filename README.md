@@ -6,7 +6,7 @@ GridPulse Global explores electricity across India, South Korea, the United Stat
 
 1. Extract the whole ZIP into a new folder named GridPulse-Global inside your existing outer GridPulse folder, beside the .venv folder. Keep launcher.py, the .cmd files and the gridpulse_global folder together.
 2. Double-click "Start GridPulse.cmd". Your browser opens when the local server is ready. If it stays closed, open the address printed in the window. The launcher uses the first available port from 8010 to 8019. Keep the terminal open.
-3. Choose India or South Korea and enter Operator, Analyst or Developer. To stop the server, press Ctrl+C in its terminal
+3. Choose India or South Korea and enter Operator, Analyst or Developer. To stop the server, press Ctrl+C in its terminal.
 
 The launcher finds an existing virtual environment with FastAPI and Uvicorn. If you already installed GridPulse this normally uses those packages. For a fresh environment, install fastapi and uvicorn, then run "python launcher.py". The original British dashboard, model, analyst and video remain accessible via "Original GridPulse" when the launcher finds your downloaded app.py and its dependencies load. The add-on uses its own Python package and database.
 
