@@ -2,7 +2,7 @@
 
 GridPulse Global explores electricity across India, South Korea, the United States, Japan, Germany, France, the United Kingdom and Brazil. It includes monthly national demand, timestamped intraday monitoring, a country comparison and an evaluated one-month forecast.
 
-## Start on Window
+## Start on Windows
 
 1. Extract the whole ZIP into a new folder named GridPulse-Global inside your existing outer GridPulse folder, beside the .venv folder. Keep launcher.py, the .cmd files and the gridpulse_global folder together.
 2. Double-click "Start GridPulse.cmd". Your browser opens when the local server is ready. If it stays closed, open the address printed in the window. The launcher uses the first available port from 8010 to 8019. Keep the terminal open.
