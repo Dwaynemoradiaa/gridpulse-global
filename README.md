@@ -1,6 +1,6 @@
 # GridPulse Global
 
-GridPulse Global explores electricity across India, South Korea, the United States, Japan, Germany, France, the United Kingdom and Brazil. It includes monthly national demand, timestamped intraday monitoring, a country comparison and an evaluated one-month forecast.
+GridPulse Global explores electricity across India, South Korea, the United States, Japan, Germany, France, the United Kingdom and Brazil. It includes monthly national demand, timestamped intraday monitoring, a country comparison and an evaluated one-month forecast
 
 ## Start on Windows
 
